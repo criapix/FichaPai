@@ -205,6 +205,7 @@ function renderPlanos() {
     ${linha("Validade", esc(formatarData(p.validade)))}
     ${p.telefoneOperadora ? linha("Telefone", telLink(p.telefoneOperadora)) : ""}
     ${p.obs ? `<div class="obs">${esc(p.obs)}</div>` : ""}
+    ${p.acessoApp ? `<div class="obs"><strong>${esc(p.acessoApp.nome || "Acesso ao app")}:</strong><br>Login: ${esc(p.acessoApp.login)}<br>Senha: ${esc(p.acessoApp.senha)}</div>` : ""}
     ${(p.imagensCarteira || []).length ? `<div class="carteira-imgs">${p.imagensCarteira.map((img) => `<img data-enc="${esc(img.arquivo)}" data-tipo="${esc(img.tipo || "image/jpeg")}" alt="Carteirinha ${esc(p.operadora || "")}" loading="lazy" />`).join("")}</div>` : ""}
   </div>`).join("");
 }

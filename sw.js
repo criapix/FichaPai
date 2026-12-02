@@ -4,7 +4,7 @@
 //
 // IMPORTANTE: ao publicar uma atualização, troque o número da versão abaixo para
 // forçar a renovação do cache nos dispositivos.
-const CACHE = "cuidado-v14";
+const CACHE = "cuidado-v15";
 const ASSETS = [
   ".",
   "index.html",
@@ -12,8 +12,12 @@ const ASSETS = [
   "js/app.js",
   "js/crypto.js",
   "data/dados.enc.json",
-  "data/img/vivest-carteira.enc.json",
-  "data/img/cassi-carteira.enc.json",
+  "data/img/vivest-frente.enc.json",
+  "data/img/vivest-verso.enc.json",
+  "data/img/mediservice-frente.enc.json",
+  "data/img/mediservice-verso.enc.json",
+  "data/img/cassi-frente.enc.json",
+  "data/img/cassi-verso.enc.json",
   "data/img/cra-identidade.enc.json",
   "data/img/cnh.enc.json",
   "manifest.webmanifest",
